@@ -412,6 +412,11 @@ function PartyStatementModal({
       }
     >
       <div style={{ textAlign: 'center', marginBottom: 10 }}>
+        <img
+          src="./pwa-192x192.png"
+          alt={settings?.storeName ?? 'عالم الزراعة'}
+          style={{ width: 58, height: 58, objectFit: 'contain', background: '#fff', borderRadius: 12, padding: 3, marginBottom: 4, border: '1px solid var(--border)' }}
+        />
         <div className="fw-bold">{settings?.storeName ?? 'عالم الزراعة'}</div>
         <div className="text-sm fw-semi">كشف حساب {isCust ? 'العميل' : 'المورد'}: {party.name}</div>
         {party.phone && <div className="text-xs muted num">{party.phone}</div>}

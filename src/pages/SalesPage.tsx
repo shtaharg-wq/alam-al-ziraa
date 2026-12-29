@@ -714,6 +714,11 @@ function SalesInvoiceDetailModal({
       }
     >
       <div style={{ textAlign: 'center', marginBottom: 12 }}>
+        <img
+          src="./pwa-192x192.png"
+          alt={storeName}
+          style={{ width: 64, height: 64, objectFit: 'contain', background: '#fff', borderRadius: 12, padding: 3, marginBottom: 4, border: '1px solid var(--border)' }}
+        />
         <div className="fw-bold" style={{ fontSize: '1.1rem', color: 'var(--brand-800)' }}>{storeName}</div>
         {storePhone && <div className="text-xs muted">{storePhone}</div>}
         {storeAddress && <div className="text-xs muted">{storeAddress}</div>}

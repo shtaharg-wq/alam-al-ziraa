@@ -101,7 +101,7 @@ export default function App() {
   if (!ready || !settings) {
     return (
       <div className="pin-screen">
-        <img src="./pwa-192x192.png" alt="عالم الزراعة" style={{ width: 76, height: 76, borderRadius: 20, marginBottom: 14, border: '2px solid #dab65d' }} />
+        <img src="./pwa-192x192.png" alt="عالم الزراعة" style={{ width: 92, height: 92, borderRadius: 22, marginBottom: 14, border: '2px solid #dab65d', background: '#ffffff', padding: 6, objectFit: 'contain' }} />
         <h1 style={{ margin: 0, fontSize: '1.25rem' }}>نظام إدارة عالم الزراعة</h1>
         <p style={{ color: 'rgba(255,255,255,0.75)', fontSize: '0.84rem' }}>جارٍ تجهيز قاعدة البيانات المحلية...</p>
       </div>

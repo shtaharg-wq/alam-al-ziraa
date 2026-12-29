@@ -8,14 +8,14 @@ export default defineConfig({
     react(),
     VitePWA({
       registerType: 'autoUpdate',
-      includeAssets: ['favicon.png', 'apple-touch-icon.png', 'pwa-192x192.png', 'pwa-512x512.png'],
+      includeAssets: ['favicon.png', 'apple-touch-icon.png', 'pwa-192x192.png', 'pwa-512x512.png', 'pwa-maskable-512x512.png'],
       manifest: {
         name: 'نظام إدارة عالم الزراعة',
         short_name: 'عالم الزراعة',
         description:
           'تطبيق إدارة الحسابات والمبيعات والمشتريات والمخازن لمحلات المبيدات والأسمدة والمستلزمات الزراعية في مصر - يعمل بالكامل بدون إنترنت',
         theme_color: '#14422a',
-        background_color: '#14422a',
+        background_color: '#ffffff',
         display: 'standalone',
         orientation: 'portrait',
         dir: 'rtl',
@@ -38,7 +38,7 @@ export default defineConfig({
             purpose: 'any',
           },
           {
-            src: 'pwa-512x512.png',
+            src: 'pwa-maskable-512x512.png',
             sizes: '512x512',
             type: 'image/png',
             purpose: 'maskable',
