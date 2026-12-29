@@ -1,0 +1,88 @@
+:root {
+  /* Deep agricultural emerald */
+  --brand-950: #081e13;
+  --brand-900: #0c2b1b;
+  --brand-800: #14422a;
+  --brand-700: #1b5838;
+  --brand-600: #247149;
+  --brand-500: #2f8c5b;
+  --brand-100: #e4f2ea;
+  --brand-50: #f2f8f4;
+
+  /* Subtle warm gold */
+  --gold-600: #9f7820;
+  --gold-500: #c59832;
+  --gold-400: #dab65d;
+  --gold-100: #faf2dc;
+
+  /* Semantic */
+  --danger-700: #a12020;
+  --danger-600: #c62828;
+  --danger-100: #fceaea;
+  --warning-700: #9a5d07;
+  --warning-600: #c77b0d;
+  --warning-100: #fff4df;
+  --info-700: #15537c;
+  --info-100: #e6f2fa;
+  --success-700: #166534;
+  --success-100: #e6f6ec;
+
+  /* Light surfaces */
+  --bg: #f3f6f3;
+  --surface: #ffffff;
+  --surface-alt: #f7faf7;
+  --surface-elevated: #ffffff;
+  --border: #dfe7e1;
+  --border-strong: #c7d4ca;
+  --text: #112018;
+  --text-secondary: #43574b;
+  --text-muted: #667a6d;
+  --overlay: rgba(10, 26, 17, 0.56);
+
+  /* Radii & Shadows */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 22px;
+  --radius-full: 999px;
+  --shadow-xs: 0 1px 2px rgba(12, 43, 27, 0.05);
+  --shadow-sm: 0 3px 10px rgba(12, 43, 27, 0.06);
+  --shadow-md: 0 8px 24px rgba(12, 43, 27, 0.1);
+  --shadow-nav: 0 -4px 18px rgba(12, 43, 27, 0.08);
+
+  /* Layout metrics */
+  --header-h: 58px;
+  --nav-h: 66px;
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-top: env(safe-area-inset-top, 0px);
+  --font-sans: 'Cairo', system-ui, -apple-system, 'Segoe UI', Tahoma, sans-serif;
+}
+
+[data-theme='dark'] {
+  --bg: #0c1711;
+  --surface: #13221a;
+  --surface-alt: #182b21;
+  --surface-elevated: #1c3226;
+  --border: #243d30;
+  --border-strong: #315140;
+  --text: #edf4ef;
+  --text-secondary: #bdd0c3;
+  --text-muted: #8aa393;
+  --brand-100: #1b3b2a;
+  --brand-50: #162e21;
+  --gold-100: #2f2814;
+  --danger-100: #381818;
+  --warning-100: #34250f;
+  --info-100: #12293a;
+  --success-100: #143222;
+  --danger-700: #ff8e8e;
+  --warning-700: #f4c66a;
+  --info-700: #7cc4fa;
+  --success-700: #6ee79c;
+  --gold-600: #e7c66c;
+  --overlay: rgba(2, 10, 6, 0.72);
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-sm: 0 3px 10px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.52);
+  --shadow-nav: 0 -4px 20px rgba(0, 0, 0, 0.45);
+}
